@@ -1,0 +1,20 @@
+Fokker-Planck Denklemi: Olasılık Dağılımının PDE'si
+
+Fokker-Planck denklemi, stokastik süreçlerin olasılık yoğunluk fonksiyonunun zaman evrimini tanımlar.
+
+Matematiksel Formülasyon
+
+Stokastik süreç: dXt=μ(Xt,t)dt+σ(Xt,t)dWtdX_t = \mu(X_t, t)dt + \sigma(X_t, t)dW_t
+dXt​=μ(Xt​,t)dt+σ(Xt​,t)dWt​
+
+Olasılık yoğunluğu: p(x,t)p(x, t)
+p(x,t)
+
+Fokker-Planck Denklemi:
+∂p∂t=−∂∂x[μ(x,t)p]+12∂2∂x2[σ2(x,t)p]\frac{\partial p}{\partial t} = -\frac{\partial}{\partial x}[\mu(x,t)p] + \frac{1}{2}\frac{\partial^2}{\partial x^2}[\sigma^2(x,t)p]∂t∂p​=−∂x∂​[μ(x,t)p]+21​∂x2∂2​[σ2(x,t)p]
+
+Ornstein-Uhlenbeck Süreci İçin:
+dXt=θ(μ−Xt)dt+σdWtdX_t = \theta(\mu - X_t)dt + \sigma dW_tdXt​=θ(μ−Xt​)dt+σdWt​
+
+Fokker-Planck denklemi:
+∂p∂t=−∂∂x[θ(μ−x)p]+σ22∂2p∂x2\frac{\partial p}{\partial t} = -\frac{\partial}{\partial x}[\theta(\mu - x)p] + \frac{\sigma^2}{2}\frac{\partial^2 p}{\partial x^2}∂t∂p​=−∂x∂​[θ(μ−x)p]+2σ2​∂x2∂2p​

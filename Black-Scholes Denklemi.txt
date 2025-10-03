@@ -1,0 +1,42 @@
+Black-Scholes Denklemi: Nobel Ödüllü PDE
+
+Problem Tanımı :    Bir Avrupa tipi alım opsiyonunun (call option) adil fiyatını bulmak istiyoruz.
+Temel Varsayımlar:
+
+Hisse fiyatı GBM izler
+Risksiz faiz oranı sabit
+Volatilite sabit
+İşlem maliyeti yok
+Kısa satış mümkün
+
+Hisse fiyatı: dS=μSdt+σSdWdS = \mu S dt + \sigma S dW
+dS=μSdt+σSdW
+Opsiyon fiyatı: V(S,t)V(S, t)
+V(S,t)
+Itô Lemması ile:
+
+dV=∂V∂tdt+∂V∂SdS+12∂2V∂S2(dS)2dV = \frac{\partial V}{\partial t}dt + \frac{\partial V}{\partial S}dS + \frac{1}{2}\frac{\partial^2 V}{\partial S^2}(dS)^2dV=∂t∂V​dt+∂S∂V​dS+21​∂S2∂2V​(dS)2
+(dS)2=σ2S2dt(dS)^2 = \sigma^2 S^2 dt
+(dS)2=σ2S2dt kuralı ile ve risksiz portföy oluşturarak:
+
+∂V∂t+rS∂V∂S+12σ2S2∂2V∂S2=rV\boxed{\frac{\partial V}{\partial t} + rS\frac{\partial V}{\partial S} + \frac{1}{2}\sigma^2 S^2 \frac{\partial^2 V}{\partial S^2} = rV}∂t∂V​+rS∂S∂V​+21​σ2S2∂S2∂2V​=rV​
+Sınır Koşulları (Call Option için):
+
+V(S,T)=max⁡(S−K,0)V(S, T) = \max(S - K, 0)
+V(S,T)=max(S−K,0) (vade sonunda)
+
+V(0,t)=0V(0, t) = 0
+V(0,t)=0 (hisse değersizse)
+
+V(S,t)∼SV(S, t) \sim S
+V(S,t)∼S when S→∞S \to \infty
+S→∞
+
+Analitik Çözüm
+
+Black-Scholes formülü:
+C(S,t)=SΦ(d1)−Ke−r(T−t)Φ(d2)C(S, t) = S\Phi(d_1) - Ke^{-r(T-t)}\Phi(d_2)C(S,t)=SΦ(d1​)−Ke−r(T−t)Φ(d2​)
+d1=ln⁡(S/K)+(r+σ2/2)(T−t)σT−td_1 = \frac{\ln(S/K) + (r + \sigma^2/2)(T-t)}{\sigma\sqrt{T-t}}d1​=σT−t​ln(S/K)+(r+σ2/2)(T−t)​
+d2=d1−σT−td_2 = d_1 - \sigma\sqrt{T-t}d2​=d1​−σT−t​
+Φ\Phi
+Φ: Standart normal dağılımın kümülatif dağılım fonksiyonu

@@ -1,0 +1,12 @@
+2.1 Brownian Motion (Wiener Süreci)
+Finansal zaman serilerinin modellenmesinde temel yapı taşıdır.
+
+
+Özellikler:
+
+W0=0W_0 = 0
+W0​=0
+Bağımsız artışlar
+Wt−Ws∼N(0,t−s)W_t - W_s \sim N(0, t-s)
+Wt​−Ws​∼N(0,t−s)
+Sürekli fakat türevlenemeyen yollar
